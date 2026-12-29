@@ -18,7 +18,7 @@ jobs:
       - name: Build Debug APK
         run: |
           chmod +x gradlew || true
-          gradle assembleDebug || ./gradlew assembleDebug
+          ./gradlew assembleDebug || gradle assembleDebug
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
